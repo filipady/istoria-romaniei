@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://filipady.github.io/istoria-romaniei/sitemap.xml
