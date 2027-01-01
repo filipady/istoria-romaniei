@@ -42,9 +42,9 @@ Canalul **Istoria României** reproduce TOATĂ istoria României pe cronologia j
 10. Oroles și războiul cu bastarnii — [publicat](https://youtu.be/XS0_6TZZKlI)
 11. Burebista și Deceneu: unificarea geto-dacilor — [publicat](https://youtu.be/uyUuw5o9c8U)
 12. Marcus Lucullus ocupă cetățile vest-pontice — [publicat](https://youtu.be/8IYixyG1WH4)
-13. Înfrângerea lui Antonius Hybrida lângă Histria
-14. Campania lui Burebista contra boiilor și tauriscilor
-15. Burebista cucerește cetățile grecești de la Pontul Euxin
+13. Înfrângerea lui Antonius Hybrida lângă Histria — [publicat](https://youtu.be/hVzrhS0mmrk)
+14. Campania lui Burebista contra boiilor și tauriscilor — [publicat](https://youtu.be/S15JDwa9UjI)
+15. Burebista cucerește cetățile grecești de la Pontul Euxin — [publicat](https://youtu.be/x53V_nCByAM)
 16. Burebista, Pompei și Cezar; asasinarea regelui
 17. Marcus Licinius Crassus în Dobrogea: Dapyx și Zyraxes
 18. Ovidiu la Tomis; atacurile getice de la Aegyssus și Troesmis

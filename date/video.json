@@ -1,0 +1,975 @@
+{
+ "canal": "https://www.youtube.com/@IstoriaRomanieiCronica",
+ "playlist": {
+  "I": "https://www.youtube.com/playlist?list=PLPq8-62HSPGQ"
+ },
+ "episoade": {
+  "15": {
+   "youtubeId": "x53V_nCByAM",
+   "publicat": "2027-01-01T09:57:57+00:00",
+   "durata": 579,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Burebista după unificare: privirea spre Pont",
+     "act": "Prolog"
+    },
+    {
+     "t": 61,
+     "titlu": "Cetățile grecești de pe litoral",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 128,
+     "titlu": "Campania începe: de la Olbia spre sud",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 187,
+     "titlu": "Dio Chrysostomos: mărturia despre Olbia",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 237,
+     "titlu": "Histria lovită și zidurile refăcute",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 292,
+     "titlu": "Tomis și Callatis sub presiune",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 350,
+     "titlu": "Dionysopolis cruțată: Acornion, sfetnicul regelui",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 406,
+     "titlu": "Până la Apollonia: capătul campaniei",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 462,
+     "titlu": "Urmările: ieșirea la mare și comerțul pontic",
+     "act": "Epilog"
+    },
+    {
+     "t": 521,
+     "titlu": "Bilanțul: un regat la apogeu",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Burebista cucerește cetățile grecești de la Olbia la Apollonia.",
+    "Dionysopolis este cruțat, iar Acornion devine sfetnicul regelui.",
+    "Desfășurarea asediilor nu este transmisă: este o reconstituire."
+   ]
+  },
+  "14": {
+   "youtubeId": "S15JDwa9UjI",
+   "publicat": "2027-01-01T05:12:49+00:00",
+   "durata": 567,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Burebista după unificare: privirea spre vest",
+     "act": "Prolog"
+    },
+    {
+     "t": 59,
+     "titlu": "Boiii și tauriscii: celții de pe Dunărea mijlocie",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 116,
+     "titlu": "Critasirus, regele boiilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 180,
+     "titlu": "Campania: ce spune și ce nu spune Strabon",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 234,
+     "titlu": "Datarea disputată: 60–59 sau după 50 î.Hr.?",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 291,
+     "titlu": "Deznodământul: boiii și tauriscii nimiciți",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 345,
+     "titlu": "„Pustiul boiilor\" pe Dunăre",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 402,
+     "titlu": "Hotarul ajunge la Dunărea mijlocie",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 452,
+     "titlu": "Soarta supraviețuitorilor: ipoteza migrației spre vest",
+     "act": "Epilog"
+    },
+    {
+     "t": 501,
+     "titlu": "Bilanțul: o mare putere la Dunăre",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Burebista îi atacă pe boii și tauriscii conduși de Critasiros.",
+    "După Strabon, neamul boilor este aproape stins; rămâne „pustiul boilor”.",
+    "Unii arheologi coboară campania după anul 50 î.Hr."
+   ]
+  },
+  "13": {
+   "youtubeId": "hVzrhS0mmrk",
+   "publicat": "2027-01-01T01:14:21+00:00",
+   "durata": 550,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "După Lucullus: o stăpânire romană fragilă",
+     "act": "Prolog"
+    },
+    {
+     "t": 60,
+     "titlu": "Hybrida, guvernatorul Macedoniei: abuzurile",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 124,
+     "titlu": "Dardanii: fuga cu cavaleria, pedestrașii lăsați",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 175,
+     "titlu": "Spre Moesia și Histria: bastarnii vin în ajutor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 229,
+     "titlu": "Înfrângerea de lângă Histria: steagurile capturate",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 290,
+     "titlu": "Ce nu spune Dio: comandantul învingător necunoscut",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 340,
+     "titlu": "Burebista: o ipoteză, nu un fapt atestat",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 397,
+     "titlu": "Steagurile la Genucla, cetatea lui Zyraxes",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 445,
+     "titlu": "Procesul lui Hybrida și recuperarea târzie a steagurilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 495,
+     "titlu": "Bilanțul: Roma umilită la Dunărea de Jos",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Abuzurile lui Hybrida ridică cetățile de pe țărm.",
+    "Lângă Histria, guvernatorul fuge cu călărimea și își lasă pedestrimea.",
+    "Participarea lui Burebista este o ipoteză, nu un fapt atestat."
+   ]
+  },
+  "12": {
+   "youtubeId": "8IYixyG1WH4",
+   "publicat": "2026-12-31T21:16:26+00:00",
+   "durata": 577,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Roma și Mithridates: războiul pentru Pont",
+     "act": "Prolog"
+    },
+    {
+     "t": 62,
+     "titlu": "Marcus Lucullus, proconsul al Macedoniei",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 118,
+     "titlu": "Bessii, Haemus și drumul spre Dunăre",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 175,
+     "titlu": "Eutropius: ce știm și ce nu știm",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 235,
+     "titlu": "Apollonia distrusă și statuia lui Apollo",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 293,
+     "titlu": "Callatis, Parthenopolis, Tomis, Histria, Bizone",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 353,
+     "titlu": "Triumful din 71 și prima instalare romană",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 413,
+     "titlu": "Tratatul Roma–Callatis: o datare disputată",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 470,
+     "titlu": "O stăpânire fragilă, nu definitivă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 520,
+     "titlu": "Bilanțul: Roma pe litoralul pontic",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Marcus Lucullus îi bate pe bessi și coboară la mare.",
+    "Cetățile aliate lui Mithridates cad pe rând; Apollonia este distrusă.",
+    "Începe prezența romană în Dobrogea."
+   ]
+  },
+  "11": {
+   "youtubeId": "uyUuw5o9c8U",
+   "publicat": "2026-12-31T17:40:55+00:00",
+   "durata": 650,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Burebista și lumea geto-dacică fragmentată",
+     "act": "Prolog"
+    },
+    {
+     "t": 71,
+     "titlu": "Când începe domnia? 82, 70 sau 60 î.Hr.",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 135,
+     "titlu": "Strabon: exercițiu, sobrietate, ascultare",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 197,
+     "titlu": "Centrul puterii: Munții Orăștiei și Câmpia Munteană",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 258,
+     "titlu": "Deceneu, marele preot cu autoritate aproape regală",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 329,
+     "titlu": "Reforma sobrietății: tăierea viilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 393,
+     "titlu": "Legile lui Deceneu la Iordanes: o relatare târzie",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 458,
+     "titlu": "200.000 de luptători: maximul teoretic al lui Strabon",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 518,
+     "titlu": "Ce știm și ce nu știm: Strabon și Iordanes",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 586,
+     "titlu": "Cea mai mare putere dacică",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Burebista adună triburile geto-dace sub o singură ascultare.",
+    "Deceneu, marele preot, dă poruncilor greutatea voinței zeilor.",
+    "Începutul domniei și capitala rămân discutate."
+   ]
+  },
+  "10": {
+   "youtubeId": "XS0_6TZZKlI",
+   "publicat": "2026-12-31T13:17:59+00:00",
+   "durata": 575,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Oroles și lumea dacică a secolului II î.Hr.",
+     "act": "Prolog"
+    },
+    {
+     "t": 60,
+     "titlu": "Bastarnii: neamul venit dinspre Vistula și Oder",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 118,
+     "titlu": "Prima luptă: dacii, învinși de bastarni",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 170,
+     "titlu": "Ce știm și ce nu știm: un singur izvor, Justin",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 230,
+     "titlu": "Pedeapsa lui Oroles: capul la picioarele soțiilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 281,
+     "titlu": "Codul onoarei: rușinea se spală prin vitejie",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 335,
+     "titlu": "A doua luptă: victoria care șterge rușinea",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 391,
+     "titlu": "Regele ridică sancțiunile; Rubobostes",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 446,
+     "titlu": "Bilanț de capitol: secole de rezistență",
+     "act": "Epilog"
+    },
+    {
+     "t": 514,
+     "titlu": "Spre Burebista: lumea dacică se pregătește",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Dacii lui Oroles sunt învinși la prima luptă cu bastarnii.",
+    "Pedeapsa: dorm cu capul la picioare și fac treburile soțiilor, până își spală rușinea.",
+    "Singurul izvor este Justin; data și locul lipsesc."
+   ]
+  },
+  "9": {
+   "youtubeId": "s9oxmM36Zvw",
+   "publicat": "2026-12-31T08:42:31+00:00",
+   "durata": 696,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Histria: cetatea de pe golful Halmyris",
+     "act": "Prolog"
+    },
+    {
+     "t": 70,
+     "titlu": "Secolul III î.Hr.: regii geți și pacea cumpărată",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 142,
+     "titlu": "Zalmodegikos ține veniturile și prizonierii cetății",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 213,
+     "titlu": "Solia la Zalmodegikos (ISM I, 8)",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 282,
+     "titlu": "Ce știm și ce nu știm: doar inscripții",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 352,
+     "titlu": "Zoltes: raiduri la vremea secerișului",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 422,
+     "titlu": "Agathocles apără recoltele (ISM I, 15)",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 493,
+     "titlu": "Rhemaxos și cei 600 de călăreți ai lui Phradmon",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 559,
+     "titlu": "Unde stăpânea Rhemaxos? Disputa istoricilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 630,
+     "titlu": "Bilanț: pacea și protecția au un preț",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Trei soli aduc ostaticii înapoi de la regele Zalmodegikos.",
+    "Agathocles plătește, tratează și luptă împotriva lui Zoltes, cu sprijinul lui Rhemaxos.",
+    "Totul se știe din două inscripții, nu din cronici."
+   ],
+   "transcriere": "date/transcrieri/ep-009.txt"
+  },
+  "8": {
+   "youtubeId": "CLFLoM-OFJ8",
+   "publicat": "2026-12-31T01:10:20+00:00",
+   "durata": 627,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "281 î.Hr.: lumea elenistică rămâne fără stăpân",
+     "act": "Prolog"
+    },
+    {
+     "t": 75,
+     "titlu": "Cine erau celții: La Tène și Transilvania",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 153,
+     "titlu": "280 î.Hr.: cele trei coloane ale invaziei",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 219,
+     "titlu": "Bolgius îl ucide pe Ptolemeu Ceraunos",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 274,
+     "titlu": "Dunărea de Jos: geții și tribalii puși pe fugă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 327,
+     "titlu": "Ce spune Justin și ce nu spune (XXV, 1)",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 383,
+     "titlu": "Brennus spre Grecia: Termopile și Delfi",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 442,
+     "titlu": "Lysimachia, 277 î.Hr.: victoria lui Antigonus",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 500,
+     "titlu": "Tylis, Galatia și scordiscii",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 552,
+     "titlu": "Moștenirea celtică la Dunărea de Jos",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "După moartea lui Lisimah, trei cete celtice coboară spre miazăzi.",
+    "Justin spune că i-au învins și pe geți, fără loc și dată exacte.",
+    "În Transilvania, celții sunt cunoscuți mai ales din săpături."
+   ]
+  },
+  "7": {
+   "youtubeId": "x0XgD5UbKis",
+   "publicat": "2026-12-31T01:06:52+00:00",
+   "durata": 570,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Lisimah vrea teritoriile geților de la nord de Dunăre",
+     "act": "Prolog"
+    },
+    {
+     "t": 65,
+     "titlu": "Agatocle, prins de geți și eliberat cu daruri",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 124,
+     "titlu": "O campanie sau două? A doua expediție a lui Lisimah",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 188,
+     "titlu": "Stratagema lui Seuthes: setea și foamea în stepă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 250,
+     "titlu": "Helis, reședința regală nelocalizată",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 311,
+     "titlu": "Mulțimea getică cere moartea prizonierului",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 366,
+     "titlu": "De ce un rege viu e mai folositor decât unul mort",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 417,
+     "titlu": "Ospățul de la Helis: aur și argint contra lemn și corn",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 468,
+     "titlu": "Lecția lui Dromihete pentru Lisimah",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 520,
+     "titlu": "Pacea, teritoriile restituite și căsătoria",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Dromihete îi prinde pe Agatocle și apoi pe Lisimah însuși.",
+    "În loc de răzbunare, regele get alege ospățul și pacea.",
+    "O campanie sau două? Istoricii nu sunt de acord; nici Helis nu este localizată."
+   ]
+  },
+  "6": {
+   "youtubeId": "6KyzLQbBjLg",
+   "publicat": "2026-12-30T21:06:04+00:00",
+   "durata": 587,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Tracia lui Lisimah și cetățile pontice",
+     "act": "Prolog"
+    },
+    {
+     "t": 58,
+     "titlu": "Revolta Callatisului din 313 î.Hr.",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 124,
+     "titlu": "Alianța cu tracii și sciții vecini",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 184,
+     "titlu": "Lisimah trece Haemus: Odessos și Histria",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 243,
+     "titlu": "Sciții înfrânți, tracii își schimbă tabăra",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 306,
+     "titlu": "Antigon trimite ajutor: Lycon și Pausanias",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 361,
+     "titlu": "Bătălia cu Seuthes în trecătoare",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 413,
+     "titlu": "Pausanias înfrânt și ucis",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 469,
+     "titlu": "Foametea din Callatis și cei 1.000 de refugiați",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 533,
+     "titlu": "Sfârșitul asediului: 310 sau 309 î.Hr.",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Callatis alungă garnizoana lui Lisimah și ridică celelalte cetăți.",
+    "Lisimah recucerește țărmul și asediază Callatisul ani de zile.",
+    "O mie de callatieni pleacă pe mare la regele Bosforului."
+   ]
+  },
+  "5": {
+   "youtubeId": "MZfLR8R_1bk",
+   "publicat": "2026-12-30T14:22:18+00:00",
+   "durata": 562,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Stepa nord-pontică și lumea macedoneană",
+     "act": "Prolog"
+    },
+    {
+     "t": 60,
+     "titlu": "Zopyrion, guvernatorul Traciei și al Pontului",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 117,
+     "titlu": "Oastea de 30.000 pornește spre nord",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 175,
+     "titlu": "Furtuna, flota pierdută și asediul Olbiei",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 227,
+     "titlu": "Ce spun izvoarele: sciți sau geți?",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 286,
+     "titlu": "Retragerea și nimicirea armatei",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 341,
+     "titlu": "Vestea dezastrului ajunge la Alexandru",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 393,
+     "titlu": "Contrastul cu victoria din 335 î.Hr.",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 449,
+     "titlu": "Limitele puterii macedonene la Dunăre",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 507,
+     "titlu": "Dunărea rămâne graniță",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Zopyrion pornește singur spre Olbia, dar cetatea rezistă.",
+    "La întoarcere, furtuna și barbarii îi nimicesc oastea în „pustiul getic”.",
+    "Cifra de 30.000 de oameni vine de la Justin și nu poate fi verificată."
+   ]
+  },
+  "4": {
+   "youtubeId": "U5KlY7jEqBw",
+   "publicat": "2026-12-30T14:16:06+00:00",
+   "durata": 570,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Alexandru urcă pe tron și pornește spre nord",
+     "act": "Prolog"
+    },
+    {
+     "t": 66,
+     "titlu": "Tribalii lui Syrmus și insula Peuce",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 119,
+     "titlu": "Geții adunați pe malul nordic",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 177,
+     "titlu": "Cifrele lui Arrian și locul disputat al trecerii",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 240,
+     "titlu": "Trecerea Dunării în plină noapte",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 294,
+     "titlu": "Falanga iese din lanul de grâu",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 351,
+     "titlu": "Retragerea geților și căderea așezării",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 398,
+     "titlu": "Jertfe lui Zeus, lui Heracle și Istrului",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 454,
+     "titlu": "Solii și darurile neamurilor dunărene",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 509,
+     "titlu": "Dunărea rămâne hotar între lumi",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Alexandru trece Dunărea noaptea, cu luntri și cu piei umplute cu fân.",
+    "Geții își părăsesc orașul slab întărit și se retrag în stepă.",
+    "Locul trecerii este disputat; Zimnicea este una dintre ipoteze."
+   ]
+  },
+  "3": {
+   "youtubeId": "OWl4ijEoC2A",
+   "publicat": "2026-12-29T19:04:44+00:00",
+   "durata": 542,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Dobrogea în anul 339 î.Hr.",
+     "act": "Prolog"
+    },
+    {
+     "t": 62,
+     "titlu": "Regele Ateas și sciții săi",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 127,
+     "titlu": "Războiul cu histrienii și cererea de ajutor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 186,
+     "titlu": "Ateas îi trimite pe macedoneni înapoi",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 234,
+     "titlu": "Cererea de despăgubire și refuzul lui Ateas",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 285,
+     "titlu": "Pretextul statuii lui Hercule",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 337,
+     "titlu": "Bătălia din Dobrogea",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 393,
+     "titlu": "Prada: 20.000 de iepe și niciun aur",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 441,
+     "titlu": "Ambuscada tribalilor și rănirea lui Filip",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 491,
+     "titlu": "Dobrogea intră în sfera macedoneană",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Ateas trece cu sciții la sud de Dunăre și se ciocnește de „regele histrienilor”.",
+    "Filip al II-lea transformă un refuz într-un război și îl învinge.",
+    "Cine era regele fără nume rămâne o ipoteză."
+   ]
+  },
+  "2": {
+   "youtubeId": "Vtnup2BeWeI",
+   "publicat": "2026-12-29T18:36:08+00:00",
+   "durata": 615,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Introducere: Sitalkes și Regatul Odris în 429 î.Hr.",
+     "act": "Prolog"
+    },
+    {
+     "t": 67,
+     "titlu": "Mobilizarea: geții, arcașii călări din nordul Haemusului",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 131,
+     "titlu": "Tucidide și cifra de 150.000 de oameni",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 192,
+     "titlu": "O oaste care provoacă panică în lumea greacă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 249,
+     "titlu": "Marșul: traversarea munților Cercine",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 311,
+     "titlu": "Invazia Macedoniei: arcașii călări geți în avangardă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 376,
+     "titlu": "Opt zile în Chalcidice: frig, foame și lipsa proviziilor",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 437,
+     "titlu": "Diplomația secretă: Perdiccas, Seuthes și Stratonice",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 497,
+     "titlu": "Retragerea după 30 de zile, fără bătălie decisivă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 554,
+     "titlu": "Concluzie: geții, războinici redutabili",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Geții din Dobrogea merg cu regele odris Sitalkes împotriva Macedoniei.",
+    "Tucidide îi descrie: vecini cu sciții, aceleași arme, toți arcași călări.",
+    "Frigul și foamea întorc oastea acasă după vreo treizeci de zile."
+   ]
+  },
+  "1": {
+   "youtubeId": "7Oc5s6jyFuI",
+   "publicat": "2026-12-29T11:51:05+00:00",
+   "durata": 585,
+   "capitole": [
+    {
+     "t": 0,
+     "titlu": "Darius I și Imperiul Persan — contextul campaniei",
+     "act": "Prolog"
+    },
+    {
+     "t": 69,
+     "titlu": "Mobilizarea armatei persane: cifra lui Herodot",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 128,
+     "titlu": "Podul de bărci peste Bosfor și drumul spre Dunăre",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 189,
+     "titlu": "Tracii se supun fără luptă",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 248,
+     "titlu": "Geții aleg rezistența — „cei mai viteji și mai drepți dintre traci”",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 301,
+     "titlu": "Ce NU spune Herodot despre geți",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 359,
+     "titlu": "Trecerea Istrului: cureaua cu 60 de noduri",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 416,
+     "titlu": "Sciții lui Idanthyrsos și tactica pustiirii",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 465,
+     "titlu": "Retragerea de noapte a lui Darius",
+     "act": "Desfășurare"
+    },
+    {
+     "t": 522,
+     "titlu": "Urmările campaniei și episodul următor",
+     "act": "Epilog"
+    }
+   ],
+   "rezumat": [
+    "Darius trece Bosforul și Dunărea pe poduri de vase, împotriva sciților.",
+    "Geții se împotrivesc și sunt supuși; Herodot nu descrie o bătălie și nu numește un conducător.",
+    "Data (514, 513 sau 512 î.Hr.) și cifra de 700.000 de ostași sunt disputate."
+   ]
+  },
+  "16": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "17": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "18": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "19": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "20": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "21": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "22": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "23": {
+   "youtubeId": null,
+   "stare": "în curând"
+  },
+  "24": {
+   "youtubeId": null,
+   "stare": "în curând"
+  }
+ }
+}
