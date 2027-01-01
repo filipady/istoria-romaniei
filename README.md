@@ -31,17 +31,17 @@ Canalul **Istoria României** reproduce TOATĂ istoria României pe cronologia j
 ### Volumul I — Antichitatea: daci și romani
 
 1. Expediția lui Darius I și rezistența geților — [publicat](https://youtu.be/7Oc5s6jyFuI)
-2. Geții în oastea regelui odris Sitalkes
-3. Regele scit Ateas, histrienii și Filip al II-lea
-4. Alexandru cel Mare trece Dunărea împotriva geților
-5. Dezastrul generalului macedonean Zopyrion
-6. Revolta cetăților vest-pontice și asediul Callatisului
-7. Dromihete îi capturează pe Agatocle și pe Lisimah
-8. Celții la Dunărea de Jos
-9. Histria între Zalmodegikos, Zoltes și Rhemaxos
-10. Oroles și războiul cu bastarnii
-11. Burebista și Deceneu: unificarea geto-dacilor
-12. Marcus Lucullus ocupă cetățile vest-pontice
+2. Geții în oastea regelui odris Sitalkes — [publicat](https://youtu.be/Vtnup2BeWeI)
+3. Regele scit Ateas, histrienii și Filip al II-lea — [publicat](https://youtu.be/OWl4ijEoC2A)
+4. Alexandru cel Mare trece Dunărea împotriva geților — [publicat](https://youtu.be/U5KlY7jEqBw)
+5. Dezastrul generalului macedonean Zopyrion — [publicat](https://youtu.be/MZfLR8R_1bk)
+6. Revolta cetăților vest-pontice și asediul Callatisului — [publicat](https://youtu.be/6KyzLQbBjLg)
+7. Dromihete îi capturează pe Agatocle și pe Lisimah — [publicat](https://youtu.be/x0XgD5UbKis)
+8. Celții la Dunărea de Jos — [publicat](https://youtu.be/CLFLoM-OFJ8)
+9. Histria între Zalmodegikos, Zoltes și Rhemaxos — [publicat](https://youtu.be/s9oxmM36Zvw)
+10. Oroles și războiul cu bastarnii — [publicat](https://youtu.be/XS0_6TZZKlI)
+11. Burebista și Deceneu: unificarea geto-dacilor — [publicat](https://youtu.be/uyUuw5o9c8U)
+12. Marcus Lucullus ocupă cetățile vest-pontice — [publicat](https://youtu.be/8IYixyG1WH4)
 13. Înfrângerea lui Antonius Hybrida lângă Histria
 14. Campania lui Burebista contra boiilor și tauriscilor
 15. Burebista cucerește cetățile grecești de la Pontul Euxin
@@ -75,3 +75,4 @@ Canalul **Istoria României** reproduce TOATĂ istoria României pe cronologia j
 ---
 
 Realizator: Ing. Filip Adrian · https://filipadrian.ro
+
